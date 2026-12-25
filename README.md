@@ -1,5 +1,8 @@
 # jscodeshift-take-until-destroyed
 
+> [!IMPORTANT]
+> This package has moved to [manbearwiz/codemods](https://github.com/manbearwiz/codemods/tree/main/packages/jscodeshift-take-until-destroyed). The npm package name and usage are unchanged. Please open issues and pull requests there.
+
 [![npm](https://img.shields.io/npm/v/jscodeshift-take-until-destroyed?style=flat-square)](https://www.npmjs.com/package/jscodeshift-take-until-destroyed?activeTab=versions)
 [![NPM](https://img.shields.io/npm/l/jscodeshift-take-until-destroyed?style=flat-square)](https://raw.githubusercontent.com/manbearwiz/jscodeshift-take-until-destroyed/master/LICENSE)
 [![npm](https://img.shields.io/npm/dt/jscodeshift-take-until-destroyed?style=flat-square)](https://www.npmjs.com/package/jscodeshift-take-until-destroyed)
